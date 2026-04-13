@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <!-- ont Link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Tailwind link -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Configure -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            montserrat: ["Montserrat", "sans-serif"],
+            fraunces: ["Fraunces", "serif"],
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="min-h-screen flex flex-col bg-[hsl(30,38%,92%)]">
+  <main class="flex-1 flex items-center justify-center mt-5 md:mt-0">
+    <div class="bg-[hsl(0,0%,100%)] w-[95%] flex flex-col md:flex-row md:w-[50%] justify-center rounded-xl overflow-hidden">
+      <div class="flex-1">
+        <img src="./images/image-product-mobile.jpg" alt="perfume image" class=" md:hidden w-full">
+
+        <img src="./images/image-product-desktop.jpg" alt="perfume image" class="hidden md:block w-full">
+      </div>
+
+      <div class="flex-1 py-6 px-10">
+        <p class="mb-3 font-montserrat font-bold text-[hsl(228,12%,48%)] tracking-[3px]">PERFUME</p>
+        <h1 class="mb-6 font-fraunces font-bold text-[32px] md:w-[70%] text-[hsl(212,21%,14%)] leading-none">Gabrielle Essence Eau De Parfum</h1>
+        <p class="md:w-[85%] font-montserrat font-medium text-[14px] text-[hsl(228,12%,48%)]">
+          A floral, solar and voluptuous interpretation composed by Olivier Polge, Perfumer-Creator for the House of CHANEL.
+        </p>
+        <p class="my-5 font-fraunces text-[24px] font-bold text-[hsl(158,36%,37%)] flex items-center">
+          $149.99 <span class="font-montserrat font-medium pl-3 text-[hsl(228,12%,48%)] text-[12px] line-through">$169.99</span>
+        </p>
+        <button class="w-full bg-[hsl(158,36%,37%)] flex items-center justify-center gap-2 py-2 px-4 text-[hsl(0,0%,100%)] font-montserrat font-medium rounded-lg hover:bg-[hsl(158,42%,18%)]"><img src="./images/icon-cart.svg" alt="cart image " class="h-4"> Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-[0.6875rem] text-center py-3">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#" class="text-[hsl(228,45%,44%)]">Fohdilulahi</a>.
+  </footer>
+</body>
+</html>
